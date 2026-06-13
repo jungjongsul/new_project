@@ -1,0 +1,16 @@
+{
+    "name": "nbbang-calculator",
+    "version": "0.1.0",
+    "description": "더치페이 · N빵 정산 계산기 MVP",
+    "private": true,
+    "scripts": {
+        "lint": "htmlhint index.html",
+        "build": "html-validate index.html",
+        "test": "node --test"
+    },
+    "license": "MIT",
+    "devDependencies": {
+        "html-validate": "^11.5.3",
+        "htmlhint": "^1.9.2"
+    }
+}
